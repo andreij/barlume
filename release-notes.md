@@ -38,7 +38,7 @@ moment, record its audio or its MIDI.
 
 **Not used:** audio in, CV and gate, the stage. Pitch bend, aftertouch and the sustain pedal are ignored.
 
-**Where it has been tested.** With the SDK's own tools, at 44.1, 48, 96 and 192 kHz, and with simulated DAW playback. It
-has not been tried in a real DAW or on VIBE hardware yet. If something is wrong, please open an issue.
+**Where it has been tested.** With the SDK's own tools, at 44.1, 48, 96 and 192 kHz, and with simulated DAW playback; in
+the Playground in Chrome, and in the plugin in GarageBand. It has not been tried on VIBE hardware yet. If something is wrong, please open an issue.
 
 Built with the VIBE FM SDK. The licence is in `LICENSE`, credits in `CREDITS.md`.

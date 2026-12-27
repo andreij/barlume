@@ -1,0 +1,8 @@
+{
+  "what": "Drone, pad, melody and noise share one harmony: a light gliding across a lattice of chords. A spring drives them: F1 winds it, F3 HOLD keeps it awake. Turn MOOD dark or bright. Press a key and the music moves there; the pads play along. Left alone, it slows, plays one last note and falls asleep.",
+  "kinds": ["synth"],
+  "cheat": "https://github.com/andreij/barlume/blob/main/README.md#controls",
+  "image": "card.png",
+  "color": "#1FE0C4",
+  "sounds": "none – all synthesised"
+}
